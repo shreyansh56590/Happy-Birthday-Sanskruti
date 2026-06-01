@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 16th Birthday Sanskruti 🎉</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow-y:auto;
+    overflow-x:hidden;
+    background:linear-gradient(to top,#1a1a40,#4b0082,#ff1493);
+    color:white;
+    padding-bottom:50px;
+    position:relative;
+}
+
+/* Birthday Card */
+
+.card{
+    position:relative;
+    z-index:10;
+    max-width:850px;
+    margin:30px auto 80px auto;
+    padding:35px;
+    background:rgba(0,0,0,0.55);
+    border-radius:20px;
+    backdrop-filter:blur(8px);
+    box-shadow:0 0 30px rgba(255,255,255,0.2);
+    line-height:1.9;
+    text-align:center;
+    animation:fadeIn 2s ease;
+}
+
+h1{
+    color:#ffd700;
+    margin-bottom:20px;
+    font-size:2.3rem;
+    text-shadow:0 0 10px rgba(255,215,0,0.7);
+}
+
+.date{
+    color:#ffccff;
+    font-size:1.1rem;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+.highlight{
+    color:#ffd6ff;
+    font-weight:bold;
+    font-size:1.1rem;
+}
+
+.math{
+    margin:25px 0;
+    font-size:1.15rem;
+    line-height:2;
+}
+
+.list{
+    text-align:left;
+    margin-top:20px;
+    padding-left:20px;
+    line-height:2.2;
+    font-size:1.08rem;
+}
+
+.ending{
+    margin-top:30px;
+    font-size:1.2rem;
+    color:#ffe6ff;
+    line-height:2;
+}
+
+/* Balloons */
+
+.balloon{
+    position:absolute;
+    bottom:-150px;
+    width:60px;
+    height:80px;
+    border-radius:50%;
+    opacity:0.9;
+    animation:floatUp linear infinite;
+}
+
+.balloon::after{
+    content:"";
+    position:absolute;
+    width:2px;
+    height:50px;
+    background:#ccc;
+    left:50%;
+    top:80px;
+}
+
+@keyframes floatUp{
+    0%{
+        transform:translateY(0);
+    }
+
+    100%{
+        transform:translateY(-120vh);
+    }
+}
+
+/* Stars */
+
+.star{
+    position:absolute;
+    width:3px;
+    height:3px;
+    background:white;
+    border-radius:50%;
+    animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+    from{
+        opacity:0.3;
+    }
+
+    to{
+        opacity:1;
+    }
+}
+
+/* Fade Animation */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+    .card{
+        margin:20px;
+        padding:25px;
+    }
+
+    h1{
+        font-size:1.7rem;
+    }
+
+    .math,
+    .list,
+    .ending{
+        font-size:1rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Birthday Card -->
+
+<div class="card">
+
+    <h1>🎉 Happy 16ᵗʰ Birthday, Sanskruti (Sansuu)! 🎉</h1>
+
+    <div class="date">
+        04/06/2010 → 04/06/2026
+    </div>
+
+    <p class="highlight">
+        ✨ Exactly 16 years of smiles, memories, laughter,
+        and unlimited chaos! ✨
+    </p>
+
+    <div class="math">
+
+        <p>
+            If happiness were <b>mathematics</b>, then—
+        </p>
+
+        <br>
+
+        💫 <b>You = ∞ Joy ♾️</b><br>
+        💫 <b>Your Smile > Every Problem</b><br>
+        💫 <b>Your value in people’s lives = Priceless 💖</b>
+
+    </div>
+
+    <p class="highlight">
+        May your life always have:
+    </p>
+
+    <div class="list">
+
+        ➕ <b>More Happiness</b><br>
+
+        ➖ <b>Less Sadness</b><br>
+
+        ✖️ <b>Endless Success</b><br>
+
+        ➗ <b>Zero Worries</b>
+
+    </div>
+
+    <div class="ending">
+
+        🌸 And may every new year add another beautiful term
+        to the <b>equation of your life</b> 🌸
+
+    </div>
+
+    <div class="ending">
+
+        💞 <b>Happy Birthday, Sansuu!</b> 💞
+
+        <br><br>
+
+        ✨ <b>Keep shining brighter than every star in the universe</b> ✨
+
+    </div>
+
+</div>
+
+<!-- Balloons Animation -->
+
+<script>
+
+const colors = [
+    "#ff4d4d",
+    "#ffcc00",
+    "#66ff99",
+    "#66ccff",
+    "#ff99ff",
+    "#ff66cc"
+];
+
+function createBalloon(){
+
+    const balloon = document.createElement("div");
+
+    balloon.className = "balloon";
+
+    const size = Math.random() * 30 + 40;
+
+    balloon.style.width = size + "px";
+    balloon.style.height = size * 1.2 + "px";
+
+    balloon.style.left = Math.random() * 100 + "vw";
+
+    balloon.style.background =
+        colors[Math.floor(Math.random() * colors.length)];
+
+    const duration = Math.random() * 5 + 6;
+
+    balloon.style.animationDuration = duration + "s";
+
+    document.body.appendChild(balloon);
+
+    setTimeout(() => {
+        balloon.remove();
+    }, duration * 1000);
+}
+
+setInterval(createBalloon, 500);
+
+/* Create Stars */
+
+for(let i = 0; i < 80; i++){
+
+    const star = document.createElement("div");
+
+    star.className = "star";
+
+    star.style.left = Math.random() * 100 + "vw";
+
+    star.style.top = Math.random() * 100 + "vh";
+
+    star.style.animationDuration =
+        (Math.random() * 3 + 1) + "s";
+
+    document.body.appendChild(star);
+}
+
+</script>
+
+</body>
+</html>
